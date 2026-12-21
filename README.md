@@ -1,67 +1,110 @@
+<div align="center">
+
 # 🌭 Thoughts
 
-**A local-first notebook for Windows.** Capture an idea, turn it into a checklist, and find it later with full-text search or #tags. No account or cloud service required.
+**Love Apple Notes, but use Windows?**
 
-![Thoughts showing a checklist with one completed item in Classic Yellow](tasks-preview.png)
+A quiet place for video ideas, half-finished thoughts and everyday checklists.  
+Free to use · Works offline · No account or subscription
 
-## Windows preview · v0.1.0-beta.1
+[![Download for Windows x64](download.svg)](https://github.com/rootnapping/thoughts-desktop/releases/download/v0.1.0-beta.1/Thoughts-v0.1.0-beta.1-windows-x64.zip)
 
-Built for Windows x64. The interface is in English and supports multilingual notes. Choose Morning Mist, Oat Milk or Classic Yellow using the theme button in the sidebar.
+**v0.1.0-beta.1** · ZIP · 32.6 MiB · [Release notes](https://github.com/rootnapping/thoughts-desktop/releases) · [Send feedback](https://github.com/rootnapping/thoughts-desktop/issues)
 
-If a Windows ZIP is available under Releases, extract the entire archive before running Thoughts.exe. Keep the accompanying _internal folder beside it. GitHub's Source code ZIP contains the project files. For a local build, follow the instructions below.
+</div>
 
-**Privacy** · App Lock hides the interface. The local database, backups and exported files are unencrypted. Back up important notes before testing a new build.
+![Classic Yellow showing a creator's shot list, two completed shots and a caption draft](classic-yellow.png)
 
-## Run
+## Get started
 
-Keep the whole dist-light/Thoughts directory together. Launch Thoughts.exe. The app starts with a blank draft. Type in the body without a title to use the first line in the note list. Notes save automatically after a short pause. Select the folder under the title to move a note. Right-click a folder to rename or remove it. Use the dots menu for pin, trash and restore.
+1. Download the Windows ZIP above and choose **Extract All**.
+2. Open the extracted **Thoughts** folder and double-click **Thoughts.exe**. Keep the `_internal` folder beside it.
+3. Start typing. Thoughts saves automatically and uses the first line as the note title if you leave the title blank.
+
+This beta is unsigned. Back up important notes before updating. The interface is in English and supports multilingual notes.
+
+## For anyone with too many tabs open in their head
+
+I built Thoughts because I missed how easy it was to open Apple Notes and get an idea down. On Windows, I wanted to do the same thing without stopping to pick a folder or name a document.
+
+- **For creators** — Catch a hook while editing, paste a reference image, then select your shot list and click the checkbox icon. Completed shots stay in place, crossed out.
+- **For overthinkers** — Put a thought in **Unfiled** before bed. Add `#later` and use the **#** button to find it tomorrow.
+- **For everyday plans** — Pin a shopping list, check off items as you go and see your progress in the note list.
+
+## Three light themes
+
+Click the theme name at the bottom left to cycle through Morning Mist, Oat Milk and Classic Yellow. Classic Yellow is pictured above. Click either preview below to enlarge it.
+
+| Morning Mist | Oat Milk |
+|:---:|:---:|
+| [![Morning Mist with a Saturday market checklist](morning-mist.png)](morning-mist.png) | [![Oat Milk with a journal entry about starting a second channel](oat-milk.png)](oat-milk.png) |
+
+Choose your font, text size and line spacing in **Settings → Editor appearance**. Use **Aa** for headings, highlighting and lists. Double-click an image to resize it. Export a note as PDF, Word, Markdown or plain text.
+
+## Quick capture
+
+While Thoughts is running, press **Ctrl + Shift + Space** in another app. Write down the idea, then press **Ctrl + Enter** to save it to **Unfiled**. The shortcut needs to be available on your system.
+
+<details>
+<summary><strong>More keyboard shortcuts</strong></summary>
 
 | Shortcut | Action |
-| --- | --- |
-| Ctrl+N | New note |
-| Ctrl+K | Search |
-| Ctrl+Shift+Space | Quick capture while Thoughts is running, if available |
-| Ctrl+Enter | Save quick capture to Unfiled |
-| Ctrl+B / I / U | Bold, italic, underline |
-| F11 | Toggle focus mode |
+|---|---|
+| Ctrl + N | New note |
+| Ctrl + K / Ctrl + F | Search all notes / find in this note |
+| Ctrl + B / I / U | Bold / italic / underline |
+| Ctrl + Shift + V | Paste plain text |
+| Ctrl + Z / Y | Undo / redo |
+| Ctrl + Shift + T | Keep the window on top |
+| F11 | Focus mode |
+| Ctrl + L | Lock Thoughts when App Lock is enabled |
 
-Paste text or a screenshot. Select lines and press the checklist button to create tasks. Click the right-hand boxes to toggle completion. Return continues a list and a second Return on an empty item exits. Aa includes lists, highlighting and formatting. Double-click an image to change its width.
+</details>
 
-Use Ctrl+F for in-note search, Ctrl+Shift+V for plain text, Ctrl+Z and Ctrl+Y for undo and redo, and Ctrl+Shift+T to toggle the window above other windows. Add #tags inline and click # above the note list to browse. Font, size and spacing live under Settings > Editor appearance.
+## What stays on your PC
 
-Version history is opt-in under Settings. When enabled, edits keep up to 30 compressed snapshots per note, usually one per minute of editing. Use the dots menu > Version history to preview and restore. Turning it off stops recording and retains saved versions. Restoring keeps a copy of the current text. Permanent deletion removes that note's local history. Database backups can still contain previous text.
+Notes and images live in `%LOCALAPPDATA%\Thoughts\notes.sqlite`. Thoughts has no built-in cloud sync.
 
- Export the current note as PDF, DOCX, Markdown or plain text. Text omits images. Markdown uses embedded image data. Word export preserves common inline formatting but may reflow.
+**App Lock hides the interface. It does not encrypt your files.** Anyone with access to your Windows account may still read the database, backups and exports. Enable it in **Settings → App Lock**. Launching or minimizing the app locks it. There is no in-app password recovery.
 
-## App Lock
+<details>
+<summary><strong>Backups and version history</strong></summary>
 
-Enable Settings > App Lock with your own password. Ctrl+L locks the window. Launching or minimizing the main window also locks it. Lock before stepping away. Quick capture requires unlocking. This is a local interface lock only. Files, backups, exports and older builds remain accessible to someone with the same Windows account. There is no in-app password recovery.
+Thoughts keeps up to seven daily backups, created at startup. Use **Settings → Back up notes** to save a separate copy on another drive. Restoring a trusted backup replaces your library after saving a safety copy.
 
-## Storage
+Version history is off by default. Enable it in Settings to keep up to 30 previous versions per note. Open **··· → Version history** to preview or restore a version. Turning history off stops new snapshots and keeps existing ones. Backups can retain earlier text even after you delete a note.
 
-Notes and embedded images live in %LOCALAPPDATA%\Thoughts\notes.sqlite. The database and backups are unencrypted. At startup the app saves at most one snapshot per day and keeps seven daily snapshots. Use Settings to back up to another drive, restore a trusted Thoughts backup or open the data folder. Restore replaces the library after saving a safety copy.
+</details>
 
-## Build on Windows
+## Help shape Thoughts
 
-Use Python 3.13 and PowerShell in the project root.
+What were you trying to do when you got stuck? What would make it a little easier? [Open an issue or join a conversation](https://github.com/rootnapping/thoughts-desktop/issues). I read every comment and use your feedback to decide what to improve next.
 
-    python -m venv .venv
-    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-    .\.venv\Scripts\python.exe -X utf8 test_app.py
-    .\.venv\Scripts\python.exe -X utf8 test_editor.py
-    .\.venv\Scripts\pyinstaller.exe --distpath dist-light Light.spec
+For bugs, please include your Windows version, the app version and steps to reproduce the problem. Use sample notes in screenshots. Keep your database, password file and backups private.
 
-Tests use a temporary library. Close the app before rebuilding. The executable is unsigned. This is a beta build.
+<details>
+<summary><strong>Build from source on Windows</strong></summary>
 
+Use Python 3.13 and PowerShell in the repository root. Close Thoughts before rebuilding. The tests use temporary libraries.
 
-## Feedback
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -X utf8 test_app.py
+.\.venv\Scripts\python.exe -X utf8 test_editor.py
+.\.venv\Scripts\pyinstaller.exe --distpath dist-light Light.spec
+```
 
-Please describe the steps, expected result, actual result, Windows version and app version. Use fictional notes when sharing screenshots. Do not attach your database, password file or personal backups.
+Keep the entire `dist-light/Thoughts` directory together.
+
+</details>
 
 ## License
 
-Thoughts is source-available. Personal use, internal work and private study are free. Selling the software or monetizing a modified version requires written permission. See [LICENSE](LICENSE) for the full terms.
+Thoughts is source-available. Personal use, internal work and private study are free. Commercializing the software or distributing modified versions requires written permission, subject to the exceptions in the [license](LICENSE). See [third-party notices](THIRD_PARTY.md) for dependency terms.
 
-## Third-party software
+Thoughts is an independent project with no affiliation to Apple. The hot dog icon was AI-generated.
 
-See [Third-party notices](THIRD_PARTY.md). The app icon is AI-generated. It is not an Apple emoji asset.
+---
+
+🌭 **Food for thought.**
