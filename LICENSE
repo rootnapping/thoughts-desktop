@@ -1,0 +1,28 @@
+Thoughts — Free Use and Study License 1.0
+Thoughts 免费使用与学习许可 1.0
+
+Copyright © 2026 Thoughts contributors. All rights reserved except as granted below.
+版权所有 © 2026 Thoughts 贡献者。除下文明确授权外，保留所有权利。
+
+1. Scope / 适用范围
+These terms apply only to rights the licensors hold in the original Thoughts code, documentation and assets. They do not restrict rights granted by law, applicable platform terms (including GitHub's public repository and fork permissions) or third-party licenses. See THIRD_PARTY.md. In particular, you may replace or modify LGPL libraries and reverse engineer the application to debug those modifications.
+本许可仅适用于许可人对 Thoughts 原创代码、文档和素材享有的权利。法律、适用平台条款（包括 GitHub 对公开仓库及其分叉的规定）以及第三方许可证授予的权利不受限制。详见 THIRD_PARTY.md。你可以替换或修改 LGPL 库，并为调试这些修改而对应用进行逆向工程。
+
+2. Free use / 免费使用
+You may download, install, back up and run Thoughts free of charge for personal use, education and internal work, including work for a business. You may use your notes and exports commercially. This license claims no rights in your content.
+你可以免费下载、安装、备份和运行 Thoughts，用于个人、教育和内部办公，包括在企业中工作。你可以将自己写的笔记及导出内容用于商业目的。本许可不主张对你的内容享有任何权利。
+
+3. Learning and sharing / 学习和分享
+You may read, copy, build and privately modify the source for noncommercial study and experimentation. You may share the complete, unmodified official release for free with all notices and accompanying source materials intact. You may share links to the original project. Keep all copyright and license notices on copies. Except as permitted in section 1, publishing or distributing modified copies requires separate written permission.
+你可以为非商业学习和实验阅读、复制、编译及私下修改源码。可以免费分享完整、未经修改的官方发行版，须保留全部声明和配套源码材料。可以分享原项目链接。副本须保留所有版权及许可声明。除第 1 条允许的情况外，公开发布或分发修改版须另获书面许可。
+
+4. No commercialization of the software / 禁止将软件商业化
+Without separate written permission, you may not sell, rent, sublicense for a fee or otherwise monetize Thoughts or its derivatives. This includes selling a rebranded copy, incorporating its code into a paid product, charging for access or downloads, or offering it as an ad-supported or subscription service. Ordinary use under section 2 is allowed.
+未经另行书面许可，不得出售、出租、有偿再许可 Thoughts 或其衍生版本，或以其他方式利用软件本身获利。包括换名出售、将代码整合进付费产品、收取访问或下载费用，以及将它作为广告变现或订阅服务提供。第 2 条所述的正常使用不受影响。
+
+5. Warranty / 免责声明
+To the extent permitted by law the software is provided as is, without warranties. The licensors are not liable for losses arising from use of the software to the extent permitted by law. Back up important notes.
+在法律允许的范围内，软件按现状提供，不提供担保，许可人不对因使用软件造成的损失承担责任。请备份重要笔记。
+
+Both language versions describe the same terms. If they differ, the English text controls to the extent permitted by law.
+两种语言版本表达相同条款。如有差异，在法律允许范围内以英文为准。
